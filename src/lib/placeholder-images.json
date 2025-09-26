@@ -1,3 +1,52 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "chicken-adobo",
+      "description": "A classic Filipino Chicken Adobo simmering in a pot.",
+      "imageUrl": "https://images.unsplash.com/photo-1753939844802-98d5e8a4ee48?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjaGlja2VuJTIwYWRvYm98ZW58MHx8fHwxNzU4NzkzMDI0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "chicken adobo"
+    },
+    {
+      "id": "tinola",
+      "description": "A comforting bowl of Chicken Tinola with ginger and papaya.",
+      "imageUrl": "https://images.unsplash.com/photo-1753939844802-98d5e8a4ee48?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjaGlja2VuJTIwdGlub2xhfGVufDB8fHx8MTc1ODgxMjI0Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "chicken tinola"
+    },
+    {
+      "id": "pork-sinigang",
+      "description": "A sour and savory Pork Sinigang with various vegetables.",
+      "imageUrl": "https://images.unsplash.com/photo-1669031063380-61fac15460d5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxwb3JrJTIwc2luaWdhbmd8ZW58MHx8fHwxNzU4ODU4MDI0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "pork sinigang"
+    },
+    {
+      "id": "lechon-kawali",
+      "description": "Crispy Lechon Kawali with a side of dipping sauce.",
+      "imageUrl": "https://images.unsplash.com/photo-1676057873274-4db1b58d7f5e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8bGVjaG9uJTIwa2F3YWxpfGVufDB8fHx8MTc1ODg1ODAyNHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "lechon kawali"
+    },
+    {
+      "id": "beef-caldereta",
+      "description": "A rich and hearty Beef Caldereta stew.",
+      "imageUrl": "https://images.unsplash.com/photo-1545433243-0a87e3fed9b4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxiZWVmJTIwY2FsZGVyZXRhfGVufDB8fHx8MTc1ODg1ODAyNHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "beef caldereta"
+    },
+    {
+      "id": "kare-kare",
+      "description": "A traditional Kare-Kare with oxtail and peanut sauce.",
+      "imageUrl": "https://images.unsplash.com/photo-1580636319416-bb90117ead47?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxrYXJlJTIwa2FyZXxlbnwwfHx8fDE3NTg4NTgwMjR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "kare kare"
+    },
+    {
+      "id": "adobong-kangkong",
+      "description": "A simple and delicious plate of Adobong Kangkong.",
+      "imageUrl": "https://images.unsplash.com/photo-1677428737550-28acc1a760d6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8d2F0ZXIlMjBzcGluYWNofGVufDB8fHx8MTc1ODg1ODAyNXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "water spinach"
+    },
+    {
+      "id": "ginataang-kalabasa",
+      "description": "A creamy Ginataang Kalabasa at Sitaw in a bowl.",
+      "imageUrl": "https://images.unsplash.com/photo-1585494716074-4788d5a54b1d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxzcXVhc2glMjBjb2NvbnV0fGVufDB8fHx8MTc1ODg1ODAyNXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "squash coconut"
+    }
+  ]
 }
