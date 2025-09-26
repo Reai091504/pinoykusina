@@ -3,12 +3,15 @@ import { VeganIcon } from '@/components/icons/vegan-icon';
 import { ChickenIcon } from '@/components/icons/chicken-icon';
 import { PorkIcon } from '@/components/icons/pork-icon';
 import { BeefIcon } from '@/components/icons/beef-icon';
+import { Fish, Cake } from 'lucide-react';
 
 export const categories: Category[] = [
-  { name: 'Vegan', icon: VeganIcon, description: "Plant-based Filipino delights." },
-  { name: 'Chicken', icon: ChickenIcon, description: "Poultry dishes, Pinoy style." },
   { name: 'Pork', icon: PorkIcon, description: "Hearty and savory pork recipes." },
+  { name: 'Chicken', icon: ChickenIcon, description: "Poultry dishes, Pinoy style." },
   { name: 'Beef', icon: BeefIcon, description: "Rich and flavorful beef stews." },
+  { name: 'Seafood', icon: Fish, description: "Fresh and delightful seafood dishes." },
+  { name: 'Vegan', icon: VeganIcon, description: "Plant-based Filipino delights." },
+  { name: 'Desserts', icon: Cake, description: "Sweet treats to complete your meal." },
 ];
 
 export const recipes: Recipe[] = [

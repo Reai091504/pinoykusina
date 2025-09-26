@@ -4,11 +4,24 @@ import { cn } from '@/lib/utils';
 import { Toaster } from '@/components/ui/toaster';
 import { Header } from '@/components/header';
 import { Footer } from '@/components/footer';
+import { Lato, Merriweather } from 'next/font/google';
 
 export const metadata: Metadata = {
   title: 'Pinoy Kusina',
   description: 'Your favorite Filipino cookbook',
 };
+
+const lato = Lato({
+  subsets: ['latin'],
+  weight: ['400', '700'],
+  variable: '--font-lato',
+});
+
+const merriweather = Merriweather({
+  subsets: ['latin'],
+  weight: ['400', '700', '900'],
+  variable: '--font-merriweather',
+});
 
 export default function RootLayout({
   children,
@@ -16,13 +29,8 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className="scroll-smooth">
-      <head>
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
-        <link href="https://fonts.googleapis.com/css2?family=Alegreya:wght@400;500;700;800&display=swap" rel="stylesheet" />
-      </head>
-      <body className={cn('font-body antialiased min-h-screen flex flex-col')}>
+    <html lang="en" className={cn('scroll-smooth', lato.variable, merriweather.variable)}>
+      <body className={cn('font-body antialiased min-h-screen flex flex-col bg-background')}>
         <Header />
         <main className="flex-grow">{children}</main>
         <Footer />
